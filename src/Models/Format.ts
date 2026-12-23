@@ -8,6 +8,7 @@ export default class Format {
         deckSize: number | number[],
         teams: teams,
         startingLife: number,
+        singleton: boolean,
         mulliganRules?: string,
         additionalRules?: string
     ){
@@ -17,6 +18,7 @@ export default class Format {
         this.deckSize = deckSize;
         this.teams = teams;
         this.startingLife = startingLife;
+        this.singleton = singleton;
         this.mulliganRules = mulliganRules;
         this.additionalRules = additionalRules;
     }
@@ -27,6 +29,7 @@ export default class Format {
     deckSize!: number | number[]
     teams!: teams
     startingLife!: number
+    singleton!: boolean
     mulliganRules?: string
     additionalRules?: string
 }

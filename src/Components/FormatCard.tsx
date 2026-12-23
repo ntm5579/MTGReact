@@ -17,6 +17,7 @@ function FormatCard({ format }: { format: Format }) {
       </div>
       <p>Description: </p>
       <p>{format.description}</p>
+      <a href="#">More Info</a>
     </div>
   )
 }
