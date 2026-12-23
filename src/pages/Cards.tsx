@@ -1,5 +1,5 @@
 import Nav from "../Components/Nav"
-import ImgHover from "../Components/imgHover"
+import ImgHover from "../Components/ImgHover"
 import Hover from "../Models/Hover"
 import "../Components/Cards.css"
 
@@ -26,10 +26,10 @@ function Cards() {
                 justifyContent: "center",
               }}>
               <ImgHover 
-                src="src/assets/CreatureCard.png" 
-                hovers={cardHovers} 
-                width={"42vh"} 
-                height={"60vh"} 
+                src="src/assets/CreatureCard.png"
+                hovers={cardHovers}
+                width={"42vh"}
+                height={"60vh"}
               />
             </div>
           <br></br>
@@ -39,6 +39,14 @@ function Cards() {
               style= {{display: "grid"}}
             >
               <h3 className="card-type">Lands</h3>
+                <h4 className="card-subtype">Basic</h4>
+                <h4 className="card-subtype">Dual</h4>
+                  <h5>Shock</h5>
+                  <h5>Heal</h5>
+                  <h5>Scry</h5>
+                  <h5>Tap Lands</h5>
+                  <h5>Mountain Forest</h5>
+                <h4 className="card-subtype">Triple</h4>
               <h3 className="card-type">Creatures</h3>
               <h3 className="card-type">Enchantments</h3>
                 <h4 className="card-subtype">Auras</h4>
@@ -48,6 +56,7 @@ function Cards() {
               <h3 className="card-type">Artifacts</h3>
               <h3 className="card-type">Planeswalkers</h3>
               <h3 className="card-type">Battles</h3>
+              <h3 className="card-type">Tokens</h3>
             </div>
           <h2>Popular Card Effects</h2>
           <p>Sometimes cards list one word, which is the name of the effect. These effects are standard across different cards, and allow the cards to reduce the amount of text.</p>

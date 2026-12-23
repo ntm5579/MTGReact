@@ -31,7 +31,7 @@ function ImgHover({ src, hovers, width, height, tooltipLocation = "above"}: { sr
                         className={tooltipLocation === "above" ? "tooltiptext" : "tooltiptext-right"}
                         style={{width: "25vw"}}
                     >
-                        {hover.title && <h5>{hover.title}:</h5>}
+                        {hover.title && <h5 className="tooltip-title">{hover.title}:</h5>}
                         <p style={{overflow: "wrap"}}>{hover.description}</p>
                     </span>
                 </div>

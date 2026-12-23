@@ -5,6 +5,10 @@
   border-bottom: 1px dotted black; /* If you want dots under the hoverable text */
 }
 
+.tooltip-title{
+  margin: 0;
+}
+
 /* Tooltip text */
 .tooltip .tooltiptext {
   visibility: hidden;
@@ -65,9 +69,10 @@
   /* Position the tooltip text */
   position: absolute;
   z-index: 1;
-  bottom: 25%;
+  top: 50%;
   left: 100%;
   margin-left: 10px;
+  transform: translateY(-50%);
 
   /* Fade in tooltip */
   opacity: 0;
@@ -79,11 +84,11 @@
   content: "";
   position: absolute;
   top: 50%;
-  left: 0%;
-  margin-left: -5px;
+  left: -10px;
+  transform: translateY(-50%);
   border-width: 5px;
   border-style: solid;
-  border-color: #555 transparent transparent transparent;
+  border-color: transparent #555 transparent transparent;
 }
 
 /* Show the tooltip text when you mouse over the tooltip container */
