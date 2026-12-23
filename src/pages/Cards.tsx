@@ -2,17 +2,19 @@ import Nav from "../Components/Nav"
 import ImgHover from "../Components/ImgHover"
 import Hover from "../Models/Hover"
 import "../Components/Cards.css"
+import { useState } from "react"
 
 const cardHovers: Hover[] = [
-  new Hover("Name", "The name of the card.", { x: 25, y: 25 }, 25, 200), 
-  new Hover("Mana Cost", "The amount of mana required to play the card.", { x: 295, y: -5 }, 25, 70),
-  new Hover("Card Type", "The category of the card. Scroll Down to learn more about each card type.", { x: 25, y: 245 }, 25, 75), 
-  new Hover("Secondary Type", "An additional category for the card. Sometime this is used by other cards to apply additional effects.", { x: 121, y: 215 }, 25, 60), 
-  new Hover("Text Box", "The description and rules text of the card. Includes keywords (such as flying or trample), effects upon creature entering the battlefield, and any abilities that the creature can activate.", { x: 30, y: 220 }, 165, 325),
-  new Hover("Stats", "The power and toughness of the creature.", { x: 315, y:190 }, 25, 40)
+  new Hover("Name", "The name of the card.", { x: 28, y: 35 }, 25, 195), 
+  new Hover("Mana Cost", "The amount of mana required to play the card.", { x: 290, y: 10 }, 25, 70),
+  new Hover("Card Type", "The category of the card. Scroll Down to learn more about each card type.", { x: 28, y: 258 }, 25, 75), 
+  new Hover("Secondary Type", "An additional category for the card. Sometime this is used by other cards to apply additional effects.", { x: 118, y: 234 }, 23, 63), 
+  new Hover("Text Box", "The description and rules text of the card. Includes keywords (such as flying or trample), effects upon creature entering the battlefield, and any abilities that the creature can activate.", { x: 29, y: 240 }, 170, 325, undefined, "below"),
+  new Hover("Power/Toughness", "Power represents the damage the creature deals when attacking, while toughness represents the damage required to destroy it.", { x: 310, y:211 }, 30, 45, undefined, "below")
 ];
 
 function Cards() {
+  const [showTooltips, setShowTooltips] = useState(true);
   return (
     <>
       <Nav/>
@@ -20,6 +22,9 @@ function Cards() {
         <h1>Cards</h1>
           <h2>How to Read a Card</h2>
             <p>Hover over the encircled areas to read more about each part of a card.</p>
+            <button onClick={() => {setShowTooltips(!showTooltips);}}>
+              {showTooltips ? "Hide" : "Show"} the Tooltips
+            </button>
             <div
               style={{
                 display: "flex",
@@ -27,7 +32,7 @@ function Cards() {
               }}>
               <ImgHover 
                 src="src/assets/CreatureCard.png"
-                hovers={cardHovers}
+                hovers={showTooltips ? cardHovers : []}
                 width={"42vh"}
                 height={"60vh"}
               />

@@ -24,7 +24,7 @@
   z-index: 1;
   bottom: 125%;
   left: 50%;
-  margin-left: -60px;
+  transform: translateX(-50%);
 
   /* Fade in tooltip */
   opacity: 0;
@@ -93,6 +93,90 @@
 
 /* Show the tooltip text when you mouse over the tooltip container */
 .tooltip-right:hover .tooltiptext-right {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Tooltip container */
+.tooltip-left,
+.tooltip-below {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted black;
+}
+
+/* Tooltip text */
+.tooltip-left .tooltiptext-left {
+  visibility: hidden;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 6px;
+
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  right: 100%;
+  margin-right: 10px;
+  transform: translateY(-50%);
+
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+/* Tooltip arrow */
+.tooltip-left .tooltiptext-left::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -10px;
+  transform: translateY(-50%);
+  border-width: 5px;
+  border-style: solid;
+  border-color: transparent transparent transparent #555;
+}
+
+/* Show the tooltip text when you hover over the container */
+.tooltip-left:hover .tooltiptext-left {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Tooltip text */
+.tooltip-below .tooltiptext-below {
+  visibility: hidden;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 6px;
+
+  position: absolute;
+  z-index: 1;
+  top: 100%;
+  left: 50%;
+  margin-top: 10px;
+  transform: translateX(-50%);
+
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+/* Tooltip arrow */
+.tooltip-below .tooltiptext-below::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 5px;
+  border-style: solid;
+  border-color: transparent transparent #555 transparent;
+}
+
+/* Show the tooltip text when you hover over the container */
+.tooltip-below:hover .tooltiptext-below {
   visibility: visible;
   opacity: 1;
 }

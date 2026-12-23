@@ -1,0 +1,17 @@
+.format-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.format-card{
+    border: 1px solid #ccc;
+    margin: 10px;
+    padding: 10px;
+    width: 325px;
+}
+
+.format-info{
+    display: flex;
+    flex-direction: column;
+}

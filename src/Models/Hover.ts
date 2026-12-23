@@ -3,6 +3,8 @@ type Coordiantes = {
     y: number
 }
 
+type TooltipLocations = "above" | "right" | "below" | "left"
+
 export default class Hover {
     [x: string]: any;
     constructor(
@@ -11,7 +13,8 @@ export default class Hover {
         startingCoordinates: Coordiantes,
         height: number,
         width: number,
-        color?: string
+        color?: string,
+        tooltipLocation?: TooltipLocations
     ) {
         this.title = title;
         this.description = description; 
@@ -19,6 +22,7 @@ export default class Hover {
         this.height = height;
         this.width = width;
         this.color = color;
+        this.tooltipLocation = tooltipLocation || "above";
     }
 
     startingCoordinates!: Coordiantes
@@ -27,4 +31,5 @@ export default class Hover {
     title?: string
     description!: string
     color?: string
+    tooltipLocation?: TooltipLocations
 }
