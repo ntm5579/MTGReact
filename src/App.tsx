@@ -20,6 +20,7 @@ function App() {
         <h3>Nav</h3>
         <ul>
           <li>fix trapezoid</li>
+          <li>update to ways to play</li>
         </ul>
         
         <h3>Home Page</h3>
@@ -46,20 +47,18 @@ function App() {
           <li>Fix Hover</li>
           <li>Card Types Grid</li>
           <li>Flesh out common card effects</li>
+          <li>Change out the card used</li>
+          <li>Get example of each card type</li>
         </ul>
 
-        <h3>How to Play Page</h3>
+        <h3>Ways to Play Page</h3>
         <ul>
           <li>Get links to other pages</li>
+          <li>Add a part about commander brackets</li>
         </ul>
 
         <h2>Completed</h2>
         <ul>
-          <li>Card Diagram with hover descriptions</li>
-          <li>Game Rules with hover descriptions</li>
-        </ul>
-
-        <ul> Completed
           <li>Card Diagram with hover descriptions</li>
           <li>Game Rules with hover descriptions</li>
         </ul>
