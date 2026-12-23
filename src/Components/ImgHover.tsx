@@ -1,7 +1,7 @@
 import Hover from "../Models/Hover";
 import "../Components/tooltip.css"
 
-function ImgHover({ src, hovers, width, height, tooltipLocation = "above"}: { src: string; hovers: Hover[]; width?: string | number; height?: string | number; tooltipLocation?: string }) {
+function ImgHover({ src, hovers, width, height}: { src: string; hovers: Hover[]; width?: string | number; height?: string | number; tooltipLocation?: string }) {
     return (
         <div
             className="img-hover-content"
@@ -16,7 +16,7 @@ function ImgHover({ src, hovers, width, height, tooltipLocation = "above"}: { sr
             {hovers.map((hover, index) => (
                 <div
                     key={index}
-                    className={"hover-item " + (tooltipLocation === "above" ? "tooltip" : "tooltip-right")}
+                    className={"hover-item " + (!hover.tooltipLocation || hover.tooltipLocation === "above" ? "tooltip" : "tooltip-" + hover.tooltipLocation)}
                     style={{
                         display: "flex",
                         position: "relative",
@@ -28,7 +28,7 @@ function ImgHover({ src, hovers, width, height, tooltipLocation = "above"}: { sr
                         borderRadius: "1vh",
                     }}>
                     <span 
-                        className={tooltipLocation === "above" ? "tooltiptext" : "tooltiptext-right"}
+                        className={!hover.tooltipLocation || hover.tooltipLocation === "above" ? "tooltiptext" : "tooltiptext-" + hover.tooltipLocation}
                         style={{width: "25vw"}}
                     >
                         {hover.title && <h5 className="tooltip-title">{hover.title}:</h5>}
