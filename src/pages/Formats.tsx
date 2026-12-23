@@ -6,8 +6,13 @@ function Formats() {
       <Nav/>
       <div>
         <h1>Formats</h1>
-          <h2>1's</h2>
-          <h2>Commander</h2>
+        <h2>Group Size</h2>
+          <h3>1v1</h3>
+            <h4>Standard</h4>
+          <h3>Multiplayer</h3>
+            <h4>Commander</h4>
+            <h4>Two Headed Giant</h4>
+            <h4>Arch Enemies</h4>
       </div>
     </>
   )

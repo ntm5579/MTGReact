@@ -42,10 +42,12 @@ function Cards() {
               <h3 className="card-type">Creatures</h3>
               <h3 className="card-type">Enchantments</h3>
                 <h4 className="card-subtype">Auras</h4>
+                <h4 className="card-subtype">Rooms</h4>
+                <h4 className="card-subtype">Sagas</h4>
               <h3 className="card-type">Sorceries</h3>
               <h3 className="card-type">Artifacts</h3>
               <h3 className="card-type">Planeswalkers</h3>
-              <h3 className="card-type">Sagas</h3>
+              <h3 className="card-type">Battles</h3>
             </div>
           <h2>Popular Card Effects</h2>
           <p>Sometimes cards list one word, which is the name of the effect. These effects are standard across different cards, and allow the cards to reduce the amount of text.</p>

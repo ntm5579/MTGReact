@@ -9,20 +9,54 @@ function App() {
       <Nav />
       <div>
         <h1>Learn how to play Magic: The Gathering</h1>
+        <h2>To Do</h2>
 
-        <ul> To Do
+        <h3>All Pages</h3>
+        <ul>
           <li>All Pages: Improve Styling</li>
           <li>All Pages: Fix use of px to percents to avoid layout issues</li>
-          <li>Nav: fix trapezoid</li>
-          <li>Home Page: Add a landing page</li>
-          <li>Formats Page: Make a standard component for formats and pass vars into each one. Number of players, deck size, and other rules can vary between formats.</li>
-          <li>Game Rules Page: Fix tooltip arrow for right side tooltip on </li>
-          <li>Game Rules Page: Make the 5 sections clickable and then make the subphases the hoverables </li>
-          <li>Game Rules Page: Consolidate info at bottom of page into tooltips and remove stuff at bottom</li>
-          <li>Cards Page: Fix Hover</li>
-          <li>Cards Page: Card Types Grid</li>
-          <li>Cards Page: Flesh out common card effects</li>
-          <li>How to Play Page: Get links</li>
+        </ul>
+        
+        <h3>Nav</h3>
+        <ul>
+          <li>fix trapezoid</li>
+        </ul>
+        
+        <h3>Home Page</h3>
+        <ul>
+          <li>Add a landing page</li>
+        </ul>
+
+
+        <h3>Formats Page</h3>
+        <ul>
+          <li>Make a standard component for formats and pass vars into each one. Number of players, deck size, and other rules can vary between formats.</li>
+          <li>Add sort by # of players or deck size</li>
+        </ul>
+        
+        <h3>Game Rules Page</h3>
+        <ul>
+          <li>Fix tooltip arrow for right side tooltip on </li>
+          <li>Make the 5 sections clickable and then make the subphases the hoverables </li>
+          <li>Consolidate info at bottom of page into tooltips and remove stuff at bottom</li>
+        </ul>
+
+        <h3>Cards Page</h3>
+        <ul>
+          <li>Fix Hover</li>
+          <li>Card Types Grid</li>
+          <li>Flesh out common card effects</li>
+        </ul>
+
+        <h3>How to Play Page</h3>
+        <ul>
+          <li>Get links to other pages</li>
+        </ul>
+
+        <h2>Completed</h2>
+        <ul>
+          <li>Card Diagram with hover descriptions</li>
+          <li>Game Rules with hover descriptions</li>
         </ul>
 
         <ul> Completed
