@@ -44,6 +44,12 @@ a{
   padding: 50px;
 }
 
+a.inline-link{
+  color: var(--accent);
+  text-decoration: none;
+  padding: 0px;
+}
+
 .hero {
   position: relative;
 

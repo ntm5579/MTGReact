@@ -16,8 +16,9 @@ function GameRules() {
         <Nav/>
         <div>
             <h1>Game Rules</h1>
+            <p>This is a brief overview of the rules. For the complete and up to date set of rules, visit <a className="inline-link" target="_blank" href="https://magic.wizards.com/en/rules">Official MTG Rules</a>.</p>
             <h2>Starting the Game</h2>
-                <p>Draw 7 cards. Mulligan if you're not satisfied with your hand.</p>
+                <p>Shuffle your deck and draw 7 cards. Mulligan if you're not satisfied with your hand. A mulligan allows you to dis</p>
             <h2>Turns</h2>
                 <p>Turns consist of 5 phases, some containing subphases.</p>
                 <div>

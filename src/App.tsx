@@ -13,8 +13,9 @@ function App() {
 
         <h3>All Pages</h3>
         <ul>
-          <li>All Pages: Improve Styling</li>
-          <li>All Pages: Fix use of px to percents to avoid layout issues</li>
+          <li>Improve Styling</li>
+          <li>Fix use of px to percents to avoid layout issues</li>
+          <li>New Link Style</li>
         </ul>
         
         <h3>Nav</h3>
